@@ -1,0 +1,8 @@
+[
+  { "zoneId": "z1", "date": "2024-03-01", "volume": 1200, "pipelineId": "pl1" },
+  { "zoneId": "z1", "date": "2024-03-02", "volume": 1150, "pipelineId": "pl1" },
+  { "zoneId": "z1", "date": "2024-03-03", "volume": 1300, "pipelineId": "pl1" },
+  { "zoneId": "z2", "date": "2024-03-01", "volume": 980, "pipelineId": "pl2" },
+  { "zoneId": "z2", "date": "2024-03-02", "volume": 1050, "pipelineId": "pl2" },
+  { "zoneId": "z2", "date": "2024-03-03", "volume": 1100, "pipelineId": "pl2" }
+]

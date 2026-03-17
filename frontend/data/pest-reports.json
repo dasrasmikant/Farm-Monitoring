@@ -1,0 +1,5 @@
+[
+  { "id": "pr1", "treeId": "t3", "zoneId": "z1", "pestType": "Mealybug", "date": "2024-02-28", "status": "treated" },
+  { "id": "pr2", "treeId": "t5", "zoneId": "z2", "pestType": "Scale Insect", "date": "2024-03-02", "status": "open" },
+  { "id": "pr3", "zoneId": "z1", "pestType": "Fruit Fly", "date": "2024-02-25", "status": "resolved" }
+]

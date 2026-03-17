@@ -1,0 +1,6 @@
+[
+  { "product": "NPK 19:19:19", "quantity": 500, "unit": "kg" },
+  { "product": "Urea", "quantity": 200, "unit": "kg" },
+  { "product": "Compost", "quantity": 2000, "unit": "kg" },
+  { "product": "Organic Manure", "quantity": 5000, "unit": "kg" }
+]

@@ -1,0 +1,15 @@
+{
+  "current": {
+    "temperature": 32,
+    "humidity": 65,
+    "rainfall": 0,
+    "windSpeed": 12
+  },
+  "history": [
+    { "date": "2024-02-28", "temperature": 31, "humidity": 70, "rainfall": 0, "windSpeed": 10 },
+    { "date": "2024-02-29", "temperature": 33, "humidity": 62, "rainfall": 0, "windSpeed": 14 },
+    { "date": "2024-03-01", "temperature": 32, "humidity": 65, "rainfall": 2, "windSpeed": 8 },
+    { "date": "2024-03-02", "temperature": 30, "humidity": 75, "rainfall": 5, "windSpeed": 6 },
+    { "date": "2024-03-03", "temperature": 32, "humidity": 65, "rainfall": 0, "windSpeed": 12 }
+  ]
+}

@@ -1,0 +1,7 @@
+[
+  { "id": "t1", "parcelId": "p1", "zoneId": "z1", "species": "Mango", "plantingDate": "2020-03-15", "healthStatus": "healthy", "growthStage": "fruiting" },
+  { "id": "t2", "parcelId": "p1", "zoneId": "z1", "species": "Mango", "plantingDate": "2019-05-20", "healthStatus": "healthy", "growthStage": "fruiting" },
+  { "id": "t3", "parcelId": "p2", "zoneId": "z1", "species": "Cashew", "plantingDate": "2021-01-10", "healthStatus": "at-risk", "growthStage": "vegetative" },
+  { "id": "t4", "parcelId": "p3", "zoneId": "z2", "species": "Coconut", "plantingDate": "2018-08-01", "healthStatus": "healthy", "growthStage": "mature" },
+  { "id": "t5", "parcelId": "p4", "zoneId": "z2", "species": "Mango", "plantingDate": "2022-04-12", "healthStatus": "critical", "growthStage": "sapling" }
+]

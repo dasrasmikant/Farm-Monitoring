@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Agriculture theme: Green (primary), Earth Brown (secondary), Light Gray */
+@layer base {
+  :root {
+    --background: 60 12% 97%;
+    --foreground: 25 25% 18%;
+    --card: 0 0% 100%;
+    --card-foreground: 25 25% 18%;
+    --primary: 142 52% 28%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 25 42% 28%;
+    --secondary-foreground: 60 12% 97%;
+    --accent: 60 12% 92%;
+    --accent-foreground: 25 25% 18%;
+    --muted: 60 10% 93%;
+    --muted-foreground: 25 15% 42%;
+    --destructive: 0 84% 60%;
+    --border: 25 15% 88%;
+    --input: 25 12% 90%;
+    --ring: 142 52% 28%;
+    --radius: 0.625rem;
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 25% 18%;
+    --agriculture-green: 142 52% 28%;
+    --earth-brown: 25 42% 28%;
+    --light-gray: 60 12% 96%;
+  }
+
+  .dark {
+    --background: 25 25% 10%;
+    --popover: 25 20% 14%;
+    --popover-foreground: 60 12% 96%;
+    --foreground: 60 12% 96%;
+    --card: 25 22% 14%;
+    --card-foreground: 60 12% 96%;
+    --primary: 142 45% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 25 35% 32%;
+    --secondary-foreground: 60 12% 96%;
+    --accent: 25 20% 20%;
+    --accent-foreground: 60 12% 96%;
+    --muted: 25 15% 20%;
+    --muted-foreground: 25 10% 60%;
+    --border: 25 15% 22%;
+    --input: 25 15% 22%;
+    --ring: 142 45% 42%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+/* Card hover for dashboard */
+@layer components {
+  .dashboard-card {
+    @apply transition-all duration-200 hover:shadow-md;
+  }
+  .dashboard-card:hover {
+    border-color: hsl(var(--primary) / 0.35);
+  }
+}
+
+/* Admin theme: buttons and forms */
+@layer components {
+  .btn-admin {
+    @apply rounded-lg font-medium shadow-sm transition-all focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2;
+  }
+  .form-group {
+    @apply space-y-2;
+  }
+  .form-label {
+    @apply text-sm font-medium text-foreground;
+  }
+  .admin-table-wrap {
+    @apply overflow-hidden rounded-xl border border-border bg-card shadow-sm;
+  }
+  .admin-table thead {
+    background-color: hsl(var(--muted) / 0.6);
+  }
+  .admin-table th {
+    @apply px-4 py-3.5 text-left text-xs font-semibold uppercase tracking-wider text-muted-foreground;
+  }
+  .admin-table td {
+    @apply border-t px-4 py-3 text-sm;
+    border-top-color: hsl(var(--border) / 0.8);
+  }
+  .admin-table tbody tr {
+    @apply transition-colors;
+  }
+  .admin-table tbody tr:hover {
+    background-color: hsl(var(--muted) / 0.4);
+  }
+}

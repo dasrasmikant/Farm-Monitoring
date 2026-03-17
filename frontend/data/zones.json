@@ -1,0 +1,4 @@
+[
+  { "id": "z1", "name": "Zone A - North", "parcelIds": ["p1", "p2"] },
+  { "id": "z2", "name": "Zone B - East-West", "parcelIds": ["p3", "p4"] }
+]

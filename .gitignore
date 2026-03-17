@@ -1,0 +1,17 @@
+# Dependencies
+frontend/node_modules/
+
+.pnp
+.pnp.js
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# Build outputs
+frontend/dist/
+backend/.next/
+backend/out/
+backend/.next/
+backend/out/
+backend/dist/

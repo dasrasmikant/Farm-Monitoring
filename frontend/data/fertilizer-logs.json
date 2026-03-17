@@ -1,0 +1,6 @@
+[
+  { "id": "f1", "treeId": "t1", "zoneId": "z1", "product": "NPK 19:19:19", "quantity": 2.5, "date": "2024-02-15" },
+  { "id": "f2", "treeId": "t2", "zoneId": "z1", "product": "Compost", "quantity": 10, "date": "2024-02-20" },
+  { "id": "f3", "treeId": "t3", "zoneId": "z1", "product": "Urea", "quantity": 1.5, "date": "2024-02-25" },
+  { "id": "f4", "zoneId": "z2", "product": "Organic Manure", "quantity": 50, "date": "2024-03-01" }
+]

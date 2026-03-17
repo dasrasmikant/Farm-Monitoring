@@ -1,0 +1,6 @@
+[
+  { "id": "s1", "zoneId": "z1", "date": "2024-01-15", "pH": 6.2, "nitrogen": 45, "phosphorus": 28, "potassium": 180, "organicCarbon": 0.8 },
+  { "id": "s2", "zoneId": "z1", "date": "2024-02-20", "pH": 6.0, "nitrogen": 42, "phosphorus": 30, "potassium": 175, "organicCarbon": 0.82 },
+  { "id": "s3", "zoneId": "z2", "date": "2024-01-18", "pH": 5.8, "nitrogen": 38, "phosphorus": 22, "potassium": 150, "organicCarbon": 0.65 },
+  { "id": "s4", "zoneId": "z2", "date": "2024-03-01", "pH": 6.1, "nitrogen": 48, "phosphorus": 25, "potassium": 165, "organicCarbon": 0.72 }
+]

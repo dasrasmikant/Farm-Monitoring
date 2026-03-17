@@ -1,0 +1,7 @@
+[
+  { "id": "a1", "type": "pump", "name": "Pump Station 1", "status": "operational", "location": "North Field" },
+  { "id": "a2", "type": "pump", "name": "Pump Station 2", "status": "operational", "location": "South Orchard" },
+  { "id": "a3", "type": "sensor", "name": "Soil Moisture Z1", "status": "active", "location": "Zone A" },
+  { "id": "a4", "type": "sensor", "name": "pH Sensor Z2", "status": "active", "location": "Zone B" },
+  { "id": "a5", "type": "tank", "name": "Water Tank 1", "status": "full", "location": "Main compound" }
+]

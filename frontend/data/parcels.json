@@ -1,0 +1,6 @@
+[
+  { "id": "p1", "name": "North Field", "area": 2.5, "zoneId": "z1", "coordinates": [{ "lat": 15.5, "lng": 73.8 }] },
+  { "id": "p2", "name": "South Orchard", "area": 3.2, "zoneId": "z1", "coordinates": [{ "lat": 15.49, "lng": 73.81 }] },
+  { "id": "p3", "name": "East Plot", "area": 1.8, "zoneId": "z2", "coordinates": [{ "lat": 15.51, "lng": 73.82 }] },
+  { "id": "p4", "name": "West Grove", "area": 4.0, "zoneId": "z2", "coordinates": [{ "lat": 15.48, "lng": 73.79 }] }
+]

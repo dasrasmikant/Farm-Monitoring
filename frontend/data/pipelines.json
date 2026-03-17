@@ -1,0 +1,5 @@
+[
+  { "id": "pl1", "name": "Main North Line", "status": "active", "flowMeterId": "fm1" },
+  { "id": "pl2", "name": "South Drip Line", "status": "active", "flowMeterId": "fm2" },
+  { "id": "pl3", "name": "East Sprinkler", "status": "maintenance", "flowMeterId": null }
+]

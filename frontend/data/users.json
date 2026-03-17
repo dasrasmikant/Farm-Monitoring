@@ -1,0 +1,5 @@
+[
+  { "id": "u1", "name": "Admin User", "email": "admin@farm.com", "role": "admin" },
+  { "id": "u2", "name": "Field Manager", "email": "manager@farm.com", "role": "manager" },
+  { "id": "u3", "name": "Operator", "email": "operator@farm.com", "role": "operator" }
+]
